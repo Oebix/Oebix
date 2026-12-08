@@ -7,7 +7,7 @@
 
 An AI assistant for meetings, lectures, coding and calls. It listens, understands your screen and helps you in the moment.
 
-[**Download for Windows — v0.1.0-beta.4**]([https://github.com/Oebix/Oebix/releases/tag/v0.1.0-beta.4](https://github.com/Oebix/Copilot/releases/download/v0.1.0-beta.4/Oebix_0.1.0-beta.4_x64-setup.exe)) · [YouTube](https://www.youtube.com/@OebixAi) · [X](https://x.com/OebixAi) · [Instagram](https://www.instagram.com/Oebix.Ai)
+[**Download for Windows — v0.1.0-beta.4**]([https://github.com/Oebix/Oebix/releases/tag/v0.1.0-beta.4]) · [YouTube](https://www.youtube.com/@OebixAi) · [X](https://x.com/OebixAi) · [Instagram](https://www.instagram.com/Oebix.Ai)
 
 </div>
 
@@ -25,7 +25,7 @@ An AI assistant for meetings, lectures, coding and calls. It listens, understand
 
 ## Download and install
 
-1. Open the [Releases page]([https://github.com/Oebix/Oebix/releases](https://github.com/Oebix/Copilot/releases/download/v0.1.0-beta.4/Oebix_0.1.0-beta.4_x64-setup.exe)) and download the latest `Oebix_…_x64-setup.exe`.
+1. Open the [Releases page]([https://github.com/Oebix/Oebix/releases]) and download the latest `Oebix_…_x64-setup.exe`.
 2. Run the installer. You don't need administrator rights.
 3. Open Oebix from the Start menu and sign in with Google.
 4. Follow the first-run setup. It downloads what Oebix needs and tests your microphone.
@@ -61,7 +61,6 @@ Oebix uses Google sign-in. During the beta, only approved testers can sign in. I
 
 Oebix can hear and see what is on your device. Before using it:  
 
-https://github.com/Oebix/Copilot/releases/download/v0.1.0-beta.4/Oebix_0.1.0-beta.4_x64-setup.exe
 
 - **Tell the people you're talking to** when you record or transcribe a conversation, where the law or the situation requires it.
 - **Follow the rules** of your meeting platform, employer, school or exam. Don't use Oebix where AI assistance or recording is not allowed.
