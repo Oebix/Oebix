@@ -7,7 +7,7 @@
 
 An AI assistant for meetings, lectures, coding and calls. It listens, understands your screen and helps you in the moment.
 
-[**Download for Windows — v0.1.0-beta.3**](https://github.com/Oebix/Oebix/releases/tag/v0.1.0-beta.3) · [YouTube](https://www.youtube.com/@OebixAi) · [X](https://x.com/OebixAi) · [Instagram](https://www.instagram.com/Oebix.Ai)
+[**Download for Windows — v0.1.0-beta.4**](https://github.com/Oebix/Oebix/releases/tag/v0.1.0-beta.4) · [YouTube](https://www.youtube.com/@OebixAi) · [X](https://x.com/OebixAi) · [Instagram](https://www.instagram.com/Oebix.Ai)
 
 </div>
 
