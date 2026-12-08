@@ -3,7 +3,7 @@
 <img width="2400" height="937" alt="oebix-logo-horizontal-on-dark" src="https://github.com/user-attachments/assets/9c711a18-45af-4a67-a0b3-2b1e5a079c65" />
 
 
-**Your second brain, live. Locally.**
+**Your second brain, live.**
 
 An AI assistant for meetings, lectures, coding and calls. It listens, understands your screen and helps you in the moment.
 
