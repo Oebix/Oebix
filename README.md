@@ -83,7 +83,7 @@ Please don't post screenshots that show personal information.
 
 ## Contact
 
-Support: **[support email]**
+Support: **XyloTech.in@gmail.com**
 
 ## Legal
 
