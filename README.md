@@ -41,8 +41,8 @@ While Oebix is new, Windows may show "Windows protected your PC". If you downloa
 | | |
 |---|---|
 | System | Windows 10 (64-bit, version 22H2) or Windows 11 |
-| Memory | [X] GB RAM or more recommended |
-| Disk space | [X] GB free for the app and its first-run download |
+| Memory | 16 GB RAM or more recommended |
+| Disk space | 5 GB free for the app and its first-run download |
 | Audio | A working microphone |
 | Internet | Needed for sign-in and the first-run download |
 
