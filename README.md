@@ -2,6 +2,9 @@
 
 # Oebix
 
+<img width="1024" height="1024" alt="oebix-icon-1024" src="https://github.com/user-attachments/assets/dc07cca3-3897-49f9-b8c4-59a89505b8af" />
+
+
 **Your second brain, live. Locally.**
 
 An AI assistant for meetings, lectures, coding and calls. It listens, understands your screen and helps you in the moment.
