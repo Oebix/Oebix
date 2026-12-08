@@ -61,7 +61,7 @@ Oebix uses Google sign-in. During the beta, only approved testers can sign in. I
 
 Oebix can hear and see what is on your device. Before using it:  
 
-https://github.com/Oebix/Oebix/releases](https://github.com/Oebix/Copilot/releases/download/v0.1.0-beta.4/Oebix_0.1.0-beta.4_x64-setup.exe
+https://github.com/Oebix/Copilot/releases/download/v0.1.0-beta.4/Oebix_0.1.0-beta.4_x64-setup.exe
 
 - **Tell the people you're talking to** when you record or transcribe a conversation, where the law or the situation requires it.
 - **Follow the rules** of your meeting platform, employer, school or exam. Don't use Oebix where AI assistance or recording is not allowed.
