@@ -1,6 +1,6 @@
 <div align="center">
 
-# Oebix
+# OebixAi
 
 <img width="2400" height="937" alt="oebix-logo-horizontal-on-dark" src="https://github.com/user-attachments/assets/9c711a18-45af-4a67-a0b3-2b1e5a079c65" />
 
