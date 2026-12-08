@@ -2,7 +2,7 @@
 
 # Oebix
 
-<img width="1024" height="1024" alt="oebix-icon-1024" src="https://github.com/user-attachments/assets/dc07cca3-3897-49f9-b8c4-59a89505b8af" />
+<img width="2400" height="937" alt="oebix-logo-horizontal-on-dark" src="https://github.com/user-attachments/assets/9c711a18-45af-4a67-a0b3-2b1e5a079c65" />
 
 
 **Your second brain, live. Locally.**
